@@ -1,0 +1,1 @@
+backend是后端，使用了spring三件套，fronted是前端，使用了vue3，删除了module中的包，需要自己导入下载
